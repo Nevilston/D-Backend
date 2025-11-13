@@ -1,0 +1,33 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.dylib
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test and coverage data
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Application artifacts and logs
+artifacts/
+*.log
+
+# Environment & configuration
+.env
+.env.*
+.python-version
+
+# Editors and OS cruft
+.DS_Store
+.idea/
+.vscode/
+
+# NOTE: 'venv/' is intentionally not ignored to honor the user's request.
